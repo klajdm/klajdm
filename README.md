@@ -84,4 +84,8 @@
 
 ###
 
+[![CoderCard for @Klajdi Murataj](https://coderlegion.com/codercard/Klajdi+Murataj.svg)](https://coderlegion.com/user/Klajdi+Murataj?ref=4872&utm_source=codercard&utm_medium=embed)
+
+###
+
 [linkedin]: https://www.linkedin.com/in/klajdi-murataj-511617285/
